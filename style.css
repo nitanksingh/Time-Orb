@@ -1,0 +1,81 @@
+body {
+  background: radial-gradient(circle at top, #0a001a, #000);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Georgia', serif;
+}
+
+.container {
+  text-align: center;
+  max-width: 420px;
+}
+
+.orb {
+  width: 230px;
+  height: 230px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at top, #7aa2ff, #1a1a3d);
+  box-shadow: 0 0 50px #7aa2ff;
+  position: relative;
+  cursor: pointer;
+  animation: float 3s infinite ease-in-out;
+}
+
+.glow {
+  position: absolute;
+  inset: -25px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(120,160,255,0.4), transparent 70%);
+  animation: pulse 2s infinite;
+}
+
+.crack {
+  position: absolute;
+  width: 3px;
+  height: 0%;
+  background: rgba(255,255,255,0.7);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: height 0.5s;
+}
+
+.prophecy-box {
+  min-height: 100px;
+  padding: 15px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.kisses {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.meter {
+  height: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff77c6, #ff2fc2);
+  transition: width 0.4s;
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes pulse {
+  50% { opacity: 1; }
+}
+
